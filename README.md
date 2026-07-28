@@ -1,3 +1,5 @@
+# Rendering on https://portfolio-yk7i.onrender.com
+
 # Portfolio
 
 A modern personal portfolio built with [Next.js](https://nextjs.org), [TypeScript](https://www.typescriptlang.org), and [Tailwind CSS](https://tailwindcss.com).
@@ -52,14 +54,3 @@ src/
 | `npm run build` | Build for production     |
 | `npm run start` | Start production server  |
 | `npm run lint`  | Run ESLint               |
-
-## Deploy
-
-The easiest way to deploy is [Vercel](https://vercel.com):
-
-```bash
-npx vercel
-```
-
-Or connect your GitHub repo at [vercel.com/new](https://vercel.com/new).
-# portfolio
