@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Your Name | Portfolio",
+  title: "Anish Kumar | Software Engineer",
   description:
-    "Personal portfolio showcasing projects, skills, and experience.",
+    "Portfolio of Anish Kumar — Software Engineer with 7+ years of experience in Java, Spring Boot, React, microservices, and AI-powered applications.",
 };
 
 export default function RootLayout({

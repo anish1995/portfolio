@@ -151,6 +151,39 @@ body {
   }
 }
 
+/* Hero illustration — glow from page, not baked into image */
+.hero-illustration-glow {
+  position: absolute;
+  inset: 8%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--accent) 28%, transparent) 0%,
+    color-mix(in srgb, var(--accent-secondary) 14%, transparent) 42%,
+    transparent 72%
+  );
+  filter: blur(48px);
+  opacity: 0.9;
+}
+
+.hero-illustration-frame {
+  -webkit-mask-image: radial-gradient(
+    ellipse 82% 82% at 50% 48%,
+    #000 68%,
+    transparent 100%
+  );
+  mask-image: radial-gradient(
+    ellipse 82% 82% at 50% 48%,
+    #000 68%,
+    transparent 100%
+  );
+}
+
+.hero-illustration-image {
+  filter: brightness(0.82) saturate(0.75);
+  mix-blend-mode: lighten;
+}
+
 /* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
   html {

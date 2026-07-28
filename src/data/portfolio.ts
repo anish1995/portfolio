@@ -2,15 +2,16 @@ import type { PortfolioData } from "@/types/portfolio";
 
 export const portfolio: PortfolioData = {
   name: "Anish Kumar",
-  title: "Full Stack Developer",
+  title: "Software Engineer",
   tagline:
-    "I build fast, accessible web experiences with clean code and thoughtful design.",
+    "Building scalable full-stack applications with Java, Spring Boot, React, and microservices — with 7+ years shipping production-grade systems.",
   email: "ankushanish@gmail.com",
+  phone: "+91 8210413339",
   location: "Pune, India",
 
   about: [
-    "I'm a developer passionate about crafting digital products that are both beautiful and functional. I enjoy turning complex problems into simple, elegant solutions.",
-    "When I'm not coding, you'll find me exploring new technologies, contributing to open source, or enjoying a good cup of coffee.",
+    "Software Engineer with 7+ years of experience building scalable full-stack applications using Java, Spring Boot, React.js, microservices, and REST APIs. I specialize in high-performance backend systems, responsive user interfaces, and leveraging AI-assisted development tools such as GitHub Copilot and Cursor AI to accelerate delivery while maintaining code quality.",
+    "MCA graduate from Birla Institute of Technology, Ranchi. Passionate about solving complex engineering problems, working in Agile environments, and building products that scale — from enterprise telecom microservices to AI-powered SaaS platforms.",
   ],
 
   navLinks: [
@@ -22,70 +23,149 @@ export const portfolio: PortfolioData = {
   ],
 
   socialLinks: [
-    { label: "GitHub", href: "https://github.com/yourusername" },
-    { label: "LinkedIn", href: "https://linkedin.com/in/yourusername" },
-    { label: "Twitter", href: "https://twitter.com/yourusername" },
+    { label: "Email", href: "mailto:ankushanish@gmail.com" },
+    { label: "Phone", href: "tel:+918210413339" },
+  ],
+
+  socialMedia: [
+    {
+      platform: "whatsapp",
+      label: "WhatsApp",
+      href: "https://wa.me/918210413339",
+    },
+    {
+      platform: "instagram",
+      label: "Instagram",
+      href: "https://instagram.com/ankushanish_",
+    },
+    {
+      platform: "x",
+      label: "X",
+      href: "https://x.com/",
+    },
+    {
+      platform: "facebook",
+      label: "Facebook",
+      href: "https://facebook.com/",
+    },
   ],
 
   skills: [
-    { name: "TypeScript", category: "Languages" },
+    { name: "Java", category: "Languages" },
     { name: "JavaScript", category: "Languages" },
     { name: "Python", category: "Languages" },
-    { name: "React", category: "Frontend" },
+    { name: "React.js", category: "Frontend" },
     { name: "Next.js", category: "Frontend" },
-    { name: "Tailwind CSS", category: "Frontend" },
-    { name: "Node.js", category: "Backend" },
-    { name: "PostgreSQL", category: "Backend" },
-    { name: "Docker", category: "Tools" },
-    { name: "Git", category: "Tools" },
+    { name: "Redux", category: "Frontend" },
+    { name: "Spring Boot", category: "Backend" },
+    { name: "REST APIs", category: "Backend" },
+    { name: "Microservices", category: "Backend" },
+    { name: "JPA / Hibernate", category: "Backend" },
+    { name: "SQL", category: "Databases" },
+    { name: "PostgreSQL", category: "Databases" },
+    { name: "Couchbase", category: "Databases" },
+    { name: "Docker", category: "DevOps & Cloud" },
+    { name: "OpenShift", category: "DevOps & Cloud" },
+    { name: "Jenkins", category: "DevOps & Cloud" },
+    { name: "Git", category: "DevOps & Cloud" },
+    { name: "JUnit 5", category: "Testing" },
+    { name: "Postman", category: "Testing" },
+    { name: "GitHub Copilot", category: "AI Tools" },
+    { name: "Cursor AI", category: "AI Tools" },
+    { name: "LLMs / RAG", category: "AI Tools" },
   ],
 
   projects: [
     {
-      title: "Project One",
+      title: "OpsSuite — AI Business Operations Assistant",
       description:
-        "A full-stack web application with authentication, real-time updates, and a responsive dashboard.",
-      tags: ["Next.js", "TypeScript", "PostgreSQL"],
-      liveUrl: "https://example.com",
-      repoUrl: "https://github.com/yourusername/project-one",
+        "Multi-tenant AI-powered SaaS platform with CRM, task management, document management, JWT-based RBAC, and AI features including document summarization, Q&A, meeting summarization, and email generation using LLMs.",
+      tags: ["Java", "Spring Boot", "Next.js", "PostgreSQL", "AI"],
+      liveUrl:
+        "https://ai-business-operations-assistant-frontend.onrender.com/",
     },
     {
-      title: "Project Two",
+      title: "Multi-Agent AI Business Assistant",
       description:
-        "An open-source CLI tool that automates repetitive development workflows and boosts productivity.",
-      tags: ["Node.js", "TypeScript", "CLI"],
-      repoUrl: "https://github.com/yourusername/project-two",
+        "Enterprise-grade multi-agent AI platform with specialized agents (Sales, Support, Finance, Knowledge, Manager) that collaborate on invoice follow-ups, document intelligence, customer support, and task automation via agent orchestration.",
+      tags: ["React", "Spring Boot", "Python", "LLMs", "RAG"],
     },
     {
-      title: "Project Three",
+      title: "Careerline — Study Abroad Event",
       description:
-        "A mobile-first landing page with smooth animations and optimized performance scores.",
-      tags: ["React", "Tailwind CSS", "Framer Motion"],
-      liveUrl: "https://example.com",
+        "Landing page for a study-abroad counseling coffee event with session booking, mentor highlights, and social proof. Built with React.js for a mobile-first, conversion-focused experience.",
+      tags: ["React", "Vercel", "Landing Page"],
+      liveUrl: "https://careerline.vercel.app/",
+    },
+    {
+      title: "Developer Portfolio Template",
+      description:
+        "Responsive portfolio website for a web developer and UI designer with services, project showcases, and contact form. Built as a React.js single-page application with reusable components.",
+      tags: ["React", "SPA", "UI Design"],
+      liveUrl: "https://portfolio-template-iota-gules.vercel.app/",
+    },
+    {
+      title: "Yavin — Office Space Design",
+      description:
+        "Corporate website for an office interior design studio featuring services, project gallery, client testimonials, and quote requests. Clean, professional layout built with React.js.",
+      tags: ["React", "Landing Page", "Responsive UI"],
+      liveUrl: "https://yavin-office-drab.vercel.app/",
+    },
+    {
+      title: "Corso — Training & Seminars",
+      description:
+        "Educational platform landing page for training and seminar videos with registration flows, course summaries, key takeaways, and email subscription.",
+      tags: ["React", "Landing Page", "SPA"],
+      liveUrl: "https://corso-indol.vercel.app/",
     },
   ],
 
   experience: [
     {
       role: "Software Engineer",
-      company: "Company Name",
-      period: "2023 — Present",
+      company: "Netcracker Technology",
+      period: "May 2025 — Present",
       description:
-        "Built and maintained customer-facing web applications, improved performance by 40%, and mentored junior developers.",
+        "Improved reliability of Java and Go microservices for enterprise telecom workflows, reducing recurring production incidents. Optimized 3+ microservices cutting API response time by 25%. Leveraged Cursor AI for debugging, refactoring, and feature delivery while maintaining production quality.",
     },
     {
-      role: "Junior Developer",
-      company: "Previous Company",
-      period: "2021 — 2023",
+      role: "Software Developer",
+      company: "Bell Canada (Amdocs)",
+      period: "May 2020 — May 2025",
       description:
-        "Developed REST APIs, collaborated on agile teams, and contributed to the migration of a legacy codebase to React.",
+        "Designed SCIT and EPP platforms with React.js and Spring Boot, reducing processing times by 25–30%. Built 5+ microservices, bridged Tuxedo legacy services to REST APIs, and delivered 30+ production features. Used GitHub Copilot to accelerate Spring Boot development and automated RBA workflows.",
+    },
+    {
+      role: "Software Developer Associate",
+      company: "XLCOM (CRM)",
+      period: "Nov 2019 — Apr 2020",
+      description:
+        "Contributed to CRM application development and maintenance, building backend components and improving system functionality within an Agile team.",
+    },
+    {
+      role: "Software Developer Associate",
+      company: "OPTUS (CRM)",
+      period: "Jul 2019 — Oct 2019",
+      description:
+        "Assisted in CRM application development, supporting backend components and enhancing system functionality for enterprise customer management workflows.",
     },
   ],
 
   stats: [
-    { label: "Years Experience", value: 5, suffix: "+" },
-    { label: "Projects Delivered", value: 24, suffix: "+" },
-    { label: "Technologies", value: 15, suffix: "+" },
-    { label: "Client Satisfaction", value: 99, suffix: "%" },
+    { label: "Years Experience", value: 7, suffix: "+" },
+    { label: "Production Features", value: 30, suffix: "+" },
+    { label: "Microservices Built", value: 5, suffix: "+" },
+    { label: "API Performance Gain", value: 25, suffix: "%" },
   ],
+
+  contact: {
+    timezone: "IST (UTC+5:30)",
+    responseTime: "Typically replies within 48 hours",
+    highlights: [
+      "Full-stack product development",
+      "Microservices & REST API design",
+      "React / Next.js frontends",
+      "AI tooling & LLM-powered features",
+    ],
+  },
 };

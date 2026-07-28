@@ -18,7 +18,9 @@ export default function Home() {
           name={portfolio.name}
           title={portfolio.title}
           tagline={portfolio.tagline}
+          location={portfolio.location}
           socialLinks={portfolio.socialLinks}
+          skills={portfolio.skills}
         />
         <Stats stats={portfolio.stats} />
         <About paragraphs={portfolio.about} />
@@ -27,8 +29,11 @@ export default function Home() {
         <Experience experience={portfolio.experience} />
         <Contact
           email={portfolio.email}
+          phone={portfolio.phone}
           location={portfolio.location}
-          socialLinks={portfolio.socialLinks}
+          socialMedia={portfolio.socialMedia}
+          contact={portfolio.contact}
+          currentRole={portfolio.experience[0]}
         />
       </main>
       <Footer name={portfolio.name} />

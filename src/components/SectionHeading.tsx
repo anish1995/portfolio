@@ -9,7 +9,7 @@ type SectionHeadingProps = {
 
 export function SectionHeading({ title, subtitle }: SectionHeadingProps) {
   return (
-    <div className="mb-14">
+    <div className="mb-10">
       <motion.p
         initial={{ opacity: 0, x: -12 }}
         whileInView={{ opacity: 1, x: 0 }}

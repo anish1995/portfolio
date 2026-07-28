@@ -3,14 +3,17 @@
 import { motion, type Variants } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import { HeroBackground } from "@/components/HeroBackground";
+import { HeroVisual } from "@/components/HeroVisual";
 import { AnimatedButton } from "@/components/motion/AnimatedButton";
-import type { SocialLink } from "@/types/portfolio";
+import type { Skill, SocialLink } from "@/types/portfolio";
 
 type HeroProps = {
   name: string;
   title: string;
   tagline: string;
+  location: string;
   socialLinks: SocialLink[];
+  skills: Skill[];
 };
 
 const containerVariants: Variants = {
@@ -32,7 +35,14 @@ const itemVariants: Variants = {
   },
 };
 
-export function Hero({ name, title, tagline, socialLinks }: HeroProps) {
+export function Hero({
+  name,
+  title,
+  tagline,
+  location,
+  socialLinks,
+  skills,
+}: HeroProps) {
   const sectionRef = useRef<HTMLElement>(null);
   const [isVisible, setIsVisible] = useState(true);
 
@@ -52,11 +62,11 @@ export function Hero({ name, title, tagline, socialLinks }: HeroProps) {
   return (
     <section
       ref={sectionRef}
-      className="relative flex min-h-screen items-center overflow-hidden px-6 pt-24 pb-20"
+      className="relative flex min-h-screen items-center overflow-hidden px-6 pt-24 pb-12"
     >
       <HeroBackground active={isVisible} />
 
-      <div className="relative z-10 mx-auto w-full max-w-6xl">
+      <div className="relative z-10 mx-auto grid w-full max-w-6xl items-center gap-12 lg:grid-cols-2 lg:gap-16">
         <motion.div
           variants={containerVariants}
           initial="hidden"
@@ -71,7 +81,7 @@ export function Hero({ name, title, tagline, socialLinks }: HeroProps) {
               <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
             </span>
             <span className="text-xs font-medium tracking-wide text-muted">
-              Available for work
+              {location} · Available for work
             </span>
           </motion.div>
 
@@ -84,14 +94,14 @@ export function Hero({ name, title, tagline, socialLinks }: HeroProps) {
 
           <motion.h1
             variants={itemVariants}
-            className="text-5xl font-semibold tracking-tight sm:text-6xl lg:text-7xl"
+            className="text-5xl font-semibold tracking-tight sm:text-6xl lg:text-5xl xl:text-6xl"
           >
             <span className="gradient-text">{name}</span>
           </motion.h1>
 
           <motion.p
             variants={itemVariants}
-            className="mt-5 text-xl font-medium text-foreground/80 sm:text-2xl lg:text-3xl"
+            className="mt-5 text-xl font-medium text-foreground/80 sm:text-2xl lg:text-2xl xl:text-3xl"
           >
             {title}
           </motion.p>
@@ -137,6 +147,13 @@ export function Hero({ name, title, tagline, socialLinks }: HeroProps) {
             ))}
           </motion.div>
         </motion.div>
+
+        <HeroVisual
+          name={name}
+          title={title}
+          location={location}
+          skills={skills}
+        />
       </div>
 
       <motion.div

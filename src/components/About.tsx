@@ -10,7 +10,7 @@ type AboutProps = {
 
 export function About({ paragraphs }: AboutProps) {
   return (
-    <section id="about" className="scroll-mt-24 px-6 py-28">
+    <section id="about" className="scroll-mt-24 px-6 py-16">
       <div className="mx-auto max-w-6xl">
         <SectionReveal>
           <SectionHeading
@@ -19,11 +19,11 @@ export function About({ paragraphs }: AboutProps) {
           />
         </SectionReveal>
 
-        <StaggerChildren className="grid gap-8 md:grid-cols-2">
+        <StaggerChildren className="grid auto-rows-fr gap-8 md:grid-cols-2">
           {paragraphs.map((paragraph, index) => (
-            <StaggerItem key={index}>
-              <div className="glass rounded-2xl p-8">
-                <p className="text-base leading-[1.8] text-muted sm:text-lg">
+            <StaggerItem key={index} className="h-full">
+              <div className="glass flex h-full min-h-[12rem] flex-col rounded-2xl p-8">
+                <p className="flex-1 text-base leading-[1.8] text-muted sm:text-lg">
                   {paragraph}
                 </p>
               </div>

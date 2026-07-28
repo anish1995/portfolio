@@ -11,7 +11,7 @@ type StatsProps = {
 
 export function Stats({ stats }: StatsProps) {
   return (
-    <section className="relative px-6 py-16">
+    <section className="relative px-6 py-10">
       <div className="mx-auto max-w-6xl">
         <StaggerChildren className="grid grid-cols-2 gap-6 lg:grid-cols-4">
           {stats.map((stat) => (

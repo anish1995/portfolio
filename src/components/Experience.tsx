@@ -81,7 +81,7 @@ function TimelineItem({
 
 export function Experience({ experience }: ExperienceProps) {
   return (
-    <section id="experience" className="scroll-mt-24 px-6 py-28">
+    <section id="experience" className="scroll-mt-24 px-6 py-16">
       <div className="mx-auto max-w-6xl">
         <SectionReveal>
           <SectionHeading
