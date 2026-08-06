@@ -48,6 +48,26 @@ export type ContactInfo = {
   highlights: string[];
 };
 
+export type Service = {
+  title: string;
+  description: string;
+};
+
+export type ValueProposition = {
+  title: string;
+  description: string;
+};
+
+export type ProcessStep = {
+  title: string;
+  description: string;
+};
+
+export type ProcessInfo = {
+  intro: string;
+  steps: ProcessStep[];
+};
+
 export type PortfolioData = {
   name: string;
   title: string;
@@ -56,10 +76,13 @@ export type PortfolioData = {
   phone: string;
   location: string;
   about: string[];
+  valueProposition: ValueProposition;
   navLinks: NavLink[];
   socialLinks: SocialLink[];
   socialMedia: SocialMediaLink[];
   skills: Skill[];
+  services: Service[];
+  process: ProcessInfo;
   projects: Project[];
   experience: Experience[];
   stats: Stat[];

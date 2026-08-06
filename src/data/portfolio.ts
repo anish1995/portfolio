@@ -4,19 +4,26 @@ export const portfolio: PortfolioData = {
   name: "Anish Kumar",
   title: "Software Engineer",
   tagline:
-    "Building scalable full-stack applications with Java, Spring Boot, React, and microservices — with 7+ years shipping production-grade systems.",
+    "I build production-ready AI SaaS applications that help businesses automate workflows, manage operations, and leverage AI for better decision-making. From product planning and architecture to deployment and ongoing support, I deliver complete, scalable software solutions.",
   email: "ankushanish@gmail.com",
   phone: "+91 8210413339",
   location: "Pune, India",
 
   about: [
     "Software Engineer with 7+ years of experience building scalable full-stack applications using Java, Spring Boot, React.js, microservices, and REST APIs. I specialize in high-performance backend systems, responsive user interfaces, and leveraging AI-assisted development tools such as GitHub Copilot and Cursor AI to accelerate delivery while maintaining code quality.",
-    "MCA graduate from Birla Institute of Technology, Ranchi. Passionate about solving complex engineering problems, working in Agile environments, and building products that scale — from enterprise telecom microservices to AI-powered SaaS platforms.",
+    "I can take a project from initial requirements and system design through development, cloud deployment, and long-term maintenance. My focus is on building secure, scalable, and production-ready software that delivers measurable business value.",
   ],
+
+  valueProposition: {
+    title: "Why Work With Me",
+    description:
+      "I don't just write code—I help transform ideas into production-ready software. Every project is designed with scalability, security, maintainability, and future growth in mind. Whether you're building an MVP or a complete business platform, I focus on delivering solutions that are reliable, user-friendly, and ready for real-world use.",
+  },
 
   navLinks: [
     { label: "About", href: "#about" },
     { label: "Skills", href: "#skills" },
+    { label: "Services", href: "#services" },
     { label: "Projects", href: "#projects" },
     { label: "Experience", href: "#experience" },
     { label: "Contact", href: "#contact" },
@@ -74,6 +81,71 @@ export const portfolio: PortfolioData = {
     { name: "Cursor AI", category: "AI Tools" },
     { name: "LLMs / RAG", category: "AI Tools" },
   ],
+
+  services: [
+    {
+      title: "AI SaaS Development",
+      description:
+        "Build scalable multi-tenant SaaS platforms with secure authentication, role-based access control, subscription management, dashboards, and AI-powered features designed for modern businesses.",
+    },
+    {
+      title: "AI Business Automation",
+      description:
+        "Develop intelligent applications that automate repetitive business processes, generate documents, summarize meetings, answer questions from company knowledge bases, and streamline daily operations using modern AI technologies.",
+    },
+    {
+      title: "Full Stack Development",
+      description:
+        "End-to-end application development using Spring Boot, React, Next.js, PostgreSQL, and REST APIs, following clean architecture and enterprise development practices.",
+    },
+    {
+      title: "Cloud Deployment & DevOps",
+      description:
+        "Deploy secure, production-ready applications using Docker and cloud platforms with automated deployment pipelines, monitoring, and scalable infrastructure.",
+    },
+  ],
+
+  process: {
+    intro:
+      "My development process is designed to ensure predictable delivery and high-quality outcomes:",
+    steps: [
+      {
+        title: "Requirement Discovery",
+        description:
+          "Understand business goals and define the project scope.",
+      },
+      {
+        title: "System Architecture",
+        description:
+          "Design a scalable and maintainable solution.",
+      },
+      {
+        title: "UI & Backend Development",
+        description:
+          "Build secure, responsive, and production-ready applications.",
+      },
+      {
+        title: "AI Integration",
+        description:
+          "Add intelligent automation using modern LLMs where appropriate.",
+      },
+      {
+        title: "Testing & Quality Assurance",
+        description:
+          "Validate functionality, performance, and security.",
+      },
+      {
+        title: "Deployment",
+        description:
+          "Launch the application on cloud infrastructure.",
+      },
+      {
+        title: "Ongoing Support",
+        description:
+          "Provide maintenance, enhancements, and technical assistance after delivery.",
+      },
+    ],
+  },
 
   projects: [
     {
