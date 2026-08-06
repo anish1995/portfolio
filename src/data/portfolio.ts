@@ -125,7 +125,7 @@ export const portfolio: PortfolioData = {
     {
       role: "Software Engineer",
       company: "Netcracker Technology",
-      period: "May 2025 — Present",
+      period: "May 2025 — Sept 2026",
       description:
         "Improved reliability of Java and Go microservices for enterprise telecom workflows, reducing recurring production incidents. Optimized 3+ microservices cutting API response time by 25%. Leveraged Cursor AI for debugging, refactoring, and feature delivery while maintaining production quality.",
     },
