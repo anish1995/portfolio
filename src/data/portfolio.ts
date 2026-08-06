@@ -87,8 +87,9 @@ export const portfolio: PortfolioData = {
     {
       title: "Multi-Agent AI Business Assistant",
       description:
-        "Enterprise-grade multi-agent AI platform with specialized agents (Sales, Support, Finance, Knowledge, Manager) that collaborate on invoice follow-ups, document intelligence, customer support, and task automation via agent orchestration.",
+        "Enterprise web app to monitor leads, tickets, invoices, and tasks, with natural-language AI workflows routed by a Manager agent to Sales, Support, Finance, and Knowledge agents for collections, triage, and RAG-based policy lookup.",
       tags: ["React", "Spring Boot", "Python", "LLMs", "RAG"],
+      liveUrl: "https://multiagentbusinessassistant.onrender.com",
     },
     {
       title: "Careerline — Study Abroad Event",
